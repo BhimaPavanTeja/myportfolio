@@ -144,6 +144,16 @@ export default function Home() {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-4">
           <ProjectCard
+          title="E-Commerce SaaS Dashboard"
+          description="A sleek, pixel-perfect admin dashboard built for modern e-commerce workflows."
+          details="Designed and developed a fully responsive SaaS dashboard with intuitive UX, real-time components, and a clean design system."
+          skills={["React.js", "Recharts", "TailwindCSS"]}
+          imageUrl="/projects/saas.png"
+          projectLink="https://ecommerce-sass-dashboard.vercel.app"
+          />
+
+
+          <ProjectCard
             title="Meeting Scribe - A Meeting Summarizer"
             description="Summarizes the meet and gives short, crispy info."
             details="Built with Next.js, it allows users to create summaries and share meeting notes seamlessly."
