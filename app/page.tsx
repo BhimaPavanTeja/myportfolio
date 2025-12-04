@@ -146,7 +146,7 @@ export default function Home() {
           <ProjectCard
           title="E-Commerce SaaS Dashboard"
           description="A sleek, pixel-perfect admin dashboard built for modern e-commerce workflows."
-          details="Designed and developed a fully responsive SaaS dashboard with intuitive UX, real-time components, and a clean design system."
+          details="Designed and developed a full SaaS dashboard with intuitive UX, & real-time components."
           skills={["React.js", "Recharts", "TailwindCSS"]}
           imageUrl="/projects/saas.png"
           projectLink="https://ecommerce-sass-dashboard.vercel.app"
