@@ -10,20 +10,20 @@ export default function WorkExperience() {
 
       <div className="w-full max-w-3xl space-y-8">
 
-        {/* CSI */}
+        {/* Cognizant */}
         <div className="flex items-center gap-4">
           <Image
-            src="/logos/csi.png"
-            alt="CSI Logo"
+            src="https://logos-world.net/wp-content/uploads/2023/03/Cognizant-Logo.png"
+            alt="cognizant Logo"
             width={48}
             height={48}
             className="rounded-xl"
           />
           <div className="flex flex-col">
-            <span className="font-medium text-lg">Technical Lead - CSI</span>
-            <span className="text-muted-foreground text-sm">Oct 2023 – Present</span>
+            <span className="font-medium text-lg">Intern</span>
+            <span className="text-muted-foreground text-sm">Mar 2026 – May 2026</span>
             <p className="text-sm text-muted-foreground">
-              Led technical initiatives and mentored students in software & hackathons.
+              Built server-side applications in Core Java using the Spring Framework, with a focus on scalable, efficient backend design. 
             </p>
           </div>
         </div>
@@ -49,7 +49,7 @@ export default function WorkExperience() {
         </div>
         <Separator />
         
-        {/* ClashCode */}
+        {/* NexureTech */}
         <div className="flex items-center gap-4">
           <Image
             src="/logos/clashcode.png"
@@ -59,7 +59,7 @@ export default function WorkExperience() {
             className="rounded-xl"
           />
           <div className="flex flex-col">
-            <span className="font-medium text-lg">Frontend Developer - ClashCode</span>
+            <span className="font-medium text-lg">Software Engineer Intern</span>
             <span className="text-muted-foreground text-sm">Nov 2024 – Jan 2025</span>
             <p className="text-sm text-muted-foreground">
               Improved UI responsiveness and collaborated on a gamified coding platform.
@@ -67,24 +67,6 @@ export default function WorkExperience() {
           </div>
         </div>
         <Separator />
-
-        {/* E-Cell REC */}
-        <div className="flex items-center gap-4">
-          <Image
-            src="/logos/ecell.png"
-            alt="E-Cell Logo"
-            width={48}
-            height={48}
-            className="rounded-xl"
-          />
-          <div className="flex flex-col">
-            <span className="font-medium text-lg">Web Tech Head - E-Cell REC</span>
-            <span className="text-muted-foreground text-sm">Sept 2024 – Feb 2025</span>
-            <p className="text-sm text-muted-foreground">
-              Developed club website and boosted event registrations by 50%.
-            </p>
-          </div>
-        </div>
 
       </div>
     </div>
