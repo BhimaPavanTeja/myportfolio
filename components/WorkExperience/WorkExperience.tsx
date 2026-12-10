@@ -13,7 +13,7 @@ export default function WorkExperience() {
         {/* Cognizant */}
         <div className="flex items-center gap-4">
           <Image
-            src="https://logos-world.net/wp-content/uploads/2023/03/Cognizant-Logo.png"
+            src="/logos/Cognizant-Logo.png"
             alt="cognizant Logo"
             width={48}
             height={48}
