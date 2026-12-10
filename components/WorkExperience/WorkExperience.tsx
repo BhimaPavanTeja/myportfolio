@@ -29,25 +29,6 @@ export default function WorkExperience() {
         </div>
         <Separator />
 
-
-         {/* Outlier.ai */}
-        <div className="flex items-center gap-4">
-          <Image
-            src="/logos/outlier.png"
-            alt="Outlier Logo"
-            width={48}
-            height={48}
-            className="rounded-xl"
-          />
-          <div className="flex flex-col">
-            <span className="font-medium text-lg">Frontend Expertise for AI - Outlier.ai</span>
-            <span className="text-muted-foreground text-sm">May 2025 – Jun 2025</span>
-            <p className="text-sm text-muted-foreground">
-              Contributed to UI improvements for AI-driven platforms.
-            </p>
-          </div>
-        </div>
-        <Separator />
         
         {/* NexureTech */}
         <div className="flex items-center gap-4">
